@@ -9,7 +9,7 @@ const PORT = process.env.PORT || 3000;
 
 // Middleware
 const corsOptions = {
-  origin: ['http://localhost:8081', 'http://10.0.2.2:8081', 'http://192.168.1.1:8081'],
+  origin: ['http://localhost:8081', 'http://192.168.137.178:8081', 'http://192.168.137.178:8081'],
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization']
@@ -65,5 +65,5 @@ app.use('*', (req, res) => {
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Server running on port ${PORT} and listening on all interfaces`);
   console.log(`API available at http://localhost:${PORT}/api`);
-  console.log(`For Android emulator: http://10.0.2.2:${PORT}/api`);
+  console.log(`For Android emulator: http://192.168.137.178:${PORT}/api`);
 });
